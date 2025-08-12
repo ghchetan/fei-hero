@@ -16,27 +16,27 @@ body {
   color: #333;
 }
 
-.color-blue {
+.cj-color-blue {
   color: #00a8e4;
 }
 
-.border-blue {
+.cj-border-blue {
   border-color: #00a8e4;
 }
 
-.border-right-blue {
+.cj-border-right-blue {
   border-right-color: #00a8e4;
 }
 
-.black-bottom-border {
+.cj-black-bottom-border {
   border-bottom-color: black !important;
 }
 
-.blue-bottom-border {
+.cj-blue-bottom-border {
   border-bottom-color: #00a8e4 !important;
 }
 
-.main-content {
+.cj-main-content {
   font-family: "Helvetica", sans-serif !important;
   font-size: 21px !important;
   font-weight: 500 !important;
@@ -45,7 +45,7 @@ body {
   color: rgba(51, 51, 51, 1) !important;
 }
 
-.modal-content {
+.cj-modal-content {
   padding: 30px 0px 30px 40px;
   position: relative;
   font-family: "Helvetica", sans-serif !important;
@@ -56,26 +56,27 @@ body {
   color: #575859 !important;
 }
 
-.modal-content h1 {
+.cj-modal-content h1 {
   font: 700 20px "Helvetica-Bold", sans-serif !important;
   color: #333333;
 }
 
-.modal-content h2 {
+.cj-modal-content h2 {
   font-size: 18px !important;
   font-weight: 700 !important;
-  line-height: 32px !important;
+  line-height: 24px !important;
   color: #333333;
+  margin-bottom: 0;
 }
 
-.main-content a,
-.main-content button {
+.cj-main-content a,
+.cj-main-content button {
   color: #00a8e4 !important;
   text-decoration: none !important;
 }
 
-.main-content a:hover,
-.main-content button:hover {
+.cj-main-content a:hover,
+.cj-main-content button:hover {
   text-decoration: underline !important;
 }
 
@@ -84,17 +85,17 @@ strong {
   font-weight: normal !important;
 }
 
-.bullet-list {
+.cj-bullet-list {
   list-style: disc;
   padding-left: 20px;
 }
 
-.bullet-list li {
+.cj-bullet-list li {
   margin-bottom: 10px;
   line-height: 1.4;
 }
 
-.icon-trigger {
+.cj-icon-trigger {
   background: none;
   border: none;
   padding: 0;
@@ -106,51 +107,63 @@ strong {
   line-height: 1;
 }
 
-.icon-trigger:hover {
+.cj-icon-trigger:hover {
   color: #0056b3;
 }
 
-.modal {
+.cj-modal {
   border: none;
-  box-shadow: 2px 2px 4px 0;
-  padding-right: 58px;
   width: 100%;
-  max-width: 980px;
+  box-sizing: border-box;
+  margin: auto;
+  max-width: 671px;
+  padding: 0 24px;
+  background: transparent;
 }
 
-.modal::backdrop {
+.cj-modal-medium {
+  border: none;
+  width: 100%;
+  box-sizing: border-box;
+  margin: auto;
+  max-width: 1054px;
+  padding: 0 24px;
+  background: transparent;
+}
+
+.cj-modal::backdrop {
   background-color: rgba(0, 0, 0, 0.5);
 }
 
-.close-button {
+.cj-close-button {
   color: #333333;
   position: absolute;
-  top: 10px;
-  right: 20px;
+  top: 4px;
+  right: 6px;
   font-size: 35px;
   cursor: pointer;
   background: none;
   border: none;
 }
 
-.close-button:hover,
-.close-button:focus {
+.cj-close-button:hover,
+.cj-close-button:focus {
   color: black;
 }
 
-.advantages-list {
+.cj-advantages-list {
   list-style: none;
   padding: 0;
 }
 
-.advantages-list li {
+.cj-advantages-list li {
   display: flex;
   align-items: center;
   margin-bottom: 1rem;
   font-size: 20px;
 }
 
-.advantage-icon {
+.cj-advantage-icon {
   margin-right: 15px;
   width: 59px;
   height: 58px;
@@ -175,7 +188,7 @@ th {
   font-weight: bold;
 }
 
-th.border-blue {
+th.cj-border-blue {
   border-bottom-color: black;
 }
 
@@ -183,39 +196,39 @@ td {
   text-align: center;
 }
 
-.whitespace-nowrap {
+.cj-whitespace-nowrap {
   white-space: nowrap;
 }
 
-.table-container {
-  /* overflow-x: auto; */
+.cj-table-container {
+  overflow-x: auto;
   width: 100%;
   font-size: 14px;
 }
 
-.table-container td,
-.table-container th {
+.cj-table-container td,
+.cj-table-container th {
   padding: 2px 8px;
   line-height: 1.4;
 }
 
-.group-header {
+.cj-group-header {
   text-align: center;
 }
 
-.hexagon-cell {
+.cj-hexagon-cell {
   vertical-align: middle;
 }
 
-.hexagon-cell-content {
+.cj-hexagon-cell-content {
   position: relative;
   width: 62.56px;
   height: 54.4px;
   margin: auto;
 }
 
-.hexagon-shape,
-.hexagon-inner {
+.cj-hexagon-shape,
+.cj-hexagon-inner {
   position: absolute;
   top: 0;
   left: 0;
@@ -224,11 +237,11 @@ td {
   clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
 }
 
-.hexagon-shape {
+.cj-hexagon-shape {
   background-color: #005a9c;
 }
 
-.hexagon-inner {
+.cj-hexagon-inner {
   background-color: white;
   top: 2px;
   left: 2px;
@@ -237,7 +250,7 @@ td {
   z-index: 1;
 }
 
-.hexagon-text {
+.cj-hexagon-text {
   position: relative;
   z-index: 2;
   display: flex;
@@ -251,49 +264,59 @@ td {
   line-height: 1.2;
 }
 
-.table-notes {
-  margin-top: 1rem;
+.cj-table-notes {
+  margin-top: 3px;
   list-style-position: inside;
   padding-left: 0;
   font-size: 16px;
   letter-spacing: 0.33px;
 }
 
-.fei-hero-sub-title {
-  font: 700 20px "Helvetica-Bold", sans-serif !important;
+.cj-notes-heading {
+  margin-top: 10px;
+  margin-bottom: 0px;
+  font-size: 17px;
   color: #333333;
 }
 
+.cj-fei-hero-sub-title {
+  font: 700 20px "Helvetica-Bold", sans-serif !important;
+  color: #333333;
+}
+.cj-modal-content {
+  background-color: #fff;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+  margin: auto;
+  max-width: 671px;
+  outline: 0;
+  padding: 24px;
+  width: 100%;
+}
+.cj-modal-medium .cj-modal-content {
+  max-width: 1054px;
+}
+
 @media (max-width: 670px) {
-  #optimize-fei-modal .modal {
-    width: 90%;
-    max-width: 670px;
+  #cj-advantages-modal .cj-modal-content {
+    padding: 24px;
   }
 
-  #advantages-modal {
-    max-width: 372px;
-    width: 90%;
-    padding: 0;
-  }
-
-  #advantages-modal .modal-content {
-    padding: 1.5rem;
-  }
-
-  #advantages-modal .modal-content h2 {
+  #cj-advantages-modal .cj-modal-content h2 {
     font-size: 1.125rem;
     line-height: 1.4;
     text-align: left;
     margin-bottom: 1.5rem;
   }
 
-  #advantages-modal .close-button {
+  #cj-advantages-modal .cj-close-button {
     top: 0.5rem;
     right: 0.5rem;
     font-size: 1.75rem;
   }
 
-  #advantages-modal .advantages-list li {
+  #cj-advantages-modal .cj-advantages-list li {
     font-size: 1rem;
     line-height: 1.5;
     margin-bottom: 1.5rem;
@@ -301,11 +324,11 @@ td {
     text-align: left;
   }
 
-  #advantages-modal .advantages-list li:last-child {
+  #cj-advantages-modal .cj-advantages-list li:last-child {
     margin-bottom: 0;
   }
 
-  #advantages-modal .advantage-icon {
+  #cj-advantages-modal .cj-advantage-icon {
     width: 32px;
     height: auto;
     margin-right: 1rem;

@@ -16,13 +16,13 @@
   </head>
 
   <body>
-    <main id="main-content" class="main-content">
+    <main id="cj-main-content" class="cj-main-content">
       <section itemscope itemtype="https://schema.org/Article">
         <h1 itemprop="headline">
           Understanding qwef the Fan Energy Index (FEI)
         </h1>
 
-        <ul class="bullet-list">
+        <ul class="cj-bullet-list">
           <li itemprop="articleBody">
             The Fan Energy Index (FEI) is a powerful engineering tool that
             allows you to pick the best fan system for your application.
@@ -32,9 +32,9 @@
             It's a comprehensive energy metric for identifying fan systems that
             operate more
             <button
-              class="icon-trigger"
+              class="cj-icon-trigger"
               aria-haspopup="dialog"
-              aria-controls="advantages-modal"
+              aria-controls="cj-advantages-modal"
               aria-label="Learn about the advantages of FEI"
             >
               <span class="material-symbols-outlined" aria-hidden="true"
@@ -48,9 +48,9 @@
             To get the most out of FEI, design to the latest versions of ASHRAE
             90.1 and IECC.
             <button
-              class="icon-trigger"
+              class="cj-icon-trigger"
               aria-haspopup="dialog"
-              aria-controls="optimize-fei-modal"
+              aria-controls="cj-optimize-fei-modal"
               aria-label="See example of how to optimize FEI"
             >
               <span class="material-symbols-outlined" aria-hidden="true"
@@ -79,90 +79,94 @@
     </main>
 
     <dialog
-      id="advantages-modal"
-      class="modal"
-      aria-labelledby="advantages-modal-title"
+      id="cj-advantages-modal"
+      class="cj-modal"
+      aria-labelledby="cj-advantages-modal-title"
     >
-      <div class="modal-content">
-        <h2 id="advantages-modal-title">
+      <div class="cj-modal-content">
+        <h2 id="cj-advantages-modal-title">
           Advantages of Using FEI in Fan System Selection
         </h2>
-        <ul class="advantages-list">
+        <ul class="cj-advantages-list">
           <li>
-            <img src="./fei-energy.png" alt="" class="advantage-icon" /> Higher
-            FEI values equate to lower energy consumption, operating costs, and
-            carbon emissions.
+            <img src="./fei-energy.png" alt="" class="cj-advantage-icon" />
+            Higher FEI values equate to lower energy consumption, operating
+            costs, and carbon emissions.
           </li>
           <li>
             <img
               src="./fei-selection-point-icon.png"
               alt=""
-              class="advantage-icon"
+              class="cj-advantage-icon"
             />
             Higher FEI fans have a forgiving selection point.
           </li>
           <li>
-            <img src="./fei-quite-icon.png" alt="" class="advantage-icon" />
+            <img src="./fei-quite-icon.png" alt="" class="cj-advantage-icon" />
             Higher FEI fans are usually quieter.
           </li>
           <li>
-            <img src="./fei-review.png" alt="" class="advantage-icon" /> FEI
+            <img src="./fei-review.png" alt="" class="cj-advantage-icon" /> FEI
             quickly highlights inferior fans during submittal review.
           </li>
         </ul>
-        <button class="close-button" aria-label="Close dialog">×</button>
+        <button class="cj-close-button" aria-label="Close dialog">×</button>
       </div>
     </dialog>
 
     <dialog
-      id="optimize-fei-modal"
-      class="modal"
-      aria-labelledby="optimize-fei-modal-title"
+      id="cj-optimize-fei-modal"
+      class="cj-modal cj-modal-medium"
+      aria-labelledby="cj-optimize-fei-modal-title"
     >
-      <div class="modal-content">
-        <h2 id="optimize-fei-modal-title">
+      <div class="cj-modal-content">
+        <h2 id="cj-optimize-fei-modal-title">
           See this example of how to optimize FEI on your fan schedule
         </h2>
-        <div class="table-container">
+        <div class="cj-table-container">
           <table>
             <thead>
               <tr>
-                <th rowspan="2" class="whitespace-nowrap">TAG</th>
-                <th rowspan="2" class="whitespace-nowrap">QTY</th>
-                <th rowspan="2" class="whitespace-nowrap">TYPE</th>
-                <th rowspan="2" class="whitespace-nowrap">MAKE & MODEL</th>
-                <th rowspan="2" class="whitespace-nowrap">CFM</th>
-                <th rowspan="2" class="whitespace-nowrap">"W.C.</th>
-                <th rowspan="2" class="whitespace-nowrap">BHP</th>
-                <th rowspan="2" class="whitespace-nowrap">SONES</th>
+                <th rowspan="2" class="cj-whitespace-nowrap">TAG</th>
+                <th rowspan="2" class="cj-whitespace-nowrap">QTY</th>
+                <th rowspan="2" class="cj-whitespace-nowrap">TYPE</th>
+                <th rowspan="2" class="cj-whitespace-nowrap">MAKE & MODEL</th>
+                <th rowspan="2" class="cj-whitespace-nowrap">CFM</th>
+                <th rowspan="2" class="cj-whitespace-nowrap">"W.C.</th>
+                <th rowspan="2" class="cj-whitespace-nowrap">BHP</th>
+                <th rowspan="2" class="cj-whitespace-nowrap">SONES</th>
                 <th
                   colspan="2"
-                  class="group-header whitespace-nowrap border-right-blue"
+                  class="cj-group-header cj-whitespace-nowrap cj-border-right-blue"
                 >
                   ELECTRICAL DATA
                 </th>
-                <th rowspan="2" class="whitespace-nowrap border-blue">FEI</th>
+                <th rowspan="2" class="cj-whitespace-nowrap cj-border-blue">
+                  FEI
+                </th>
                 <th
                   rowspan="2"
-                  class="whitespace-nowrap border-right-blue"
+                  class="cj-whitespace-nowrap cj-border-right-blue"
                   style="border-right-color: #00a8e4"
                 >
                   WEIGHT (LBS)
                 </th>
-                <th rowspan="2" class="whitespace-nowrap border-blue">NOTES</th>
+                <th rowspan="2" class="cj-whitespace-nowrap cj-border-blue">
+                  NOTES
+                </th>
               </tr>
               <tr>
-                <th class="whitespace-nowrap">V/C/P</th>
-                <th class="whitespace-nowrap border-right-blue">HP</th>
+                <th class="cj-whitespace-nowrap">V/C/P</th>
+                <th class="cj-whitespace-nowrap cj-border-right-blue">HP</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td class="hexagon-cell">
-                  <div class="hexagon-cell-content">
-                    <div class="hexagon-shape"></div>
-                    <div class="hexagon-inner"></div>
-                    <span class="hexagon-text">EF<br />1</span>
+                <td class="cj-hexagon-cell">
+                  <div class="cj-hexagon-cell-content">
+                    <div class="cj-hexagon-shape"></div>
+                    <div class="cj-hexagon-inner"></div>
+                    <span class="cj-hexagon-text">EF<br />1</span>
                   </div>
                 </td>
                 <td>1</td>
@@ -173,17 +177,17 @@
                 <td>1.69</td>
                 <td>17.3</td>
                 <td>460/60/3</td>
-                <td class="border-right-blue">3</td>
-                <td class="border-blue black-bottom-border">1.53</td>
-                <td class="border-right-blue">236</td>
-                <td class="border-blue black-bottom-border">1, 2, 3</td>
+                <td class="cj-border-right-blue">3</td>
+                <td class="cj-border-blue cj-black-bottom-border">1.53</td>
+                <td class="cj-border-right-blue">236</td>
+                <td class="cj-border-blue cj-black-bottom-border">1, 2, 3</td>
               </tr>
               <tr>
-                <td class="hexagon-cell">
-                  <div class="hexagon-cell-content">
-                    <div class="hexagon-shape"></div>
-                    <div class="hexagon-inner"></div>
-                    <span class="hexagon-text">EF<br />2</span>
+                <td class="cj-hexagon-cell">
+                  <div class="cj-hexagon-cell-content">
+                    <div class="cj-hexagon-shape"></div>
+                    <div class="cj-hexagon-inner"></div>
+                    <span class="cj-hexagon-text">EF<br />2</span>
                   </div>
                 </td>
                 <td>1</td>
@@ -194,17 +198,17 @@
                 <td>1.44</td>
                 <td>15.5</td>
                 <td>460/60/3</td>
-                <td class="border-right-blue">2</td>
-                <td class="border-blue black-bottom-border">1.47</td>
-                <td class="border-right-blue">119</td>
-                <td class="border-blue black-bottom-border">1, 3</td>
+                <td class="cj-border-right-blue">2</td>
+                <td class="cj-border-blue cj-black-bottom-border">1.47</td>
+                <td class="cj-border-right-blue">119</td>
+                <td class="cj-border-blue cj-black-bottom-border">1, 3</td>
               </tr>
               <tr>
-                <td class="hexagon-cell">
-                  <div class="hexagon-cell-content">
-                    <div class="hexagon-shape"></div>
-                    <div class="hexagon-inner"></div>
-                    <span class="hexagon-text">EF<br />3</span>
+                <td class="cj-hexagon-cell">
+                  <div class="cj-hexagon-cell-content">
+                    <div class="cj-hexagon-shape"></div>
+                    <div class="cj-hexagon-inner"></div>
+                    <span class="cj-hexagon-text">EF<br />3</span>
                   </div>
                 </td>
                 <td>2</td>
@@ -215,17 +219,17 @@
                 <td>0.81</td>
                 <td>15.2</td>
                 <td>460/60/3</td>
-                <td class="border-right-blue">1</td>
-                <td class="border-blue black-bottom-border">1.38</td>
-                <td class="border-right-blue">69</td>
-                <td class="border-blue black-bottom-border">1, 2, 3</td>
+                <td class="cj-border-right-blue">1</td>
+                <td class="cj-border-blue cj-black-bottom-border">1.38</td>
+                <td class="cj-border-right-blue">69</td>
+                <td class="cj-border-blue cj-black-bottom-border">1, 2, 3</td>
               </tr>
               <tr>
-                <td class="hexagon-cell">
-                  <div class="hexagon-cell-content">
-                    <div class="hexagon-shape"></div>
-                    <div class="hexagon-inner"></div>
-                    <span class="hexagon-text">EF<br />4</span>
+                <td class="cj-hexagon-cell">
+                  <div class="cj-hexagon-cell-content">
+                    <div class="cj-hexagon-shape"></div>
+                    <div class="cj-hexagon-inner"></div>
+                    <span class="cj-hexagon-text">EF<br />4</span>
                   </div>
                 </td>
                 <td>1</td>
@@ -236,29 +240,30 @@
                 <td>0.48</td>
                 <td>13.9</td>
                 <td>208/60/1</td>
-                <td class="border-right-blue">1/2</td>
-                <td class="border-blue blue-bottom-border">-</td>
-                <td class="border-right-blue">53</td>
-                <td class="border-blue blue-bottom-border">1, 2</td>
+                <td class="cj-border-right-blue">1/2</td>
+                <td class="cj-border-blue cj-blue-bottom-border">-</td>
+                <td class="cj-border-right-blue">53</td>
+                <td class="cj-border-blue cj-blue-bottom-border">1, 2</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <ol class="table-notes">
+        <p class="cj-notes-heading">NOTES:</p>
+        <ol class="cj-table-notes">
           <li>MOTORS SHALL BE HIGH EFFICIENCY EC TYPE</li>
           <li>PROVIDE WITH 12" HIGH ROOF CURB</li>
-          <li class="color-blue">
+          <li class="cj-color-blue">
             FANS SHALL MEET OR EXCEED SCHEDULED FEI VALUE AND BE LICENSED TO
             BEAR THE AMCA CRP SEAL FOR FEI
           </li>
         </ol>
-        <button class="close-button" aria-label="Close dialog">×</button>
+        <button class="cj-close-button" aria-label="Close dialog">×</button>
       </div>
     </dialog>
 
     <script>
       document.addEventListener("DOMContentLoaded", () => {
-        const modalTriggers = document.querySelectorAll(".icon-trigger");
+        const modalTriggers = document.querySelectorAll(".cj-icon-trigger");
 
         modalTriggers.forEach((trigger) => {
           const modal = document.getElementById(
@@ -269,9 +274,9 @@
           }
         });
 
-        const dialogs = document.querySelectorAll(".modal");
+        const dialogs = document.querySelectorAll(".cj-modal");
         dialogs.forEach((dialog) => {
-          const closeButton = dialog.querySelector(".close-button");
+          const closeButton = dialog.querySelector(".cj-close-button");
           if (closeButton) {
             closeButton.addEventListener("click", () => dialog.close());
           }

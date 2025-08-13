@@ -126,7 +126,7 @@ strong {
   width: 100%;
   box-sizing: border-box;
   margin: auto;
-  max-width: 1054px;
+  max-width: 1130px;
   padding: 0 24px;
   background: transparent;
 }
@@ -295,7 +295,7 @@ td {
   width: 100%;
 }
 .cj-modal-medium .cj-modal-content {
-  max-width: 1054px;
+  max-width: 1080px;
 }
 
 @media (max-width: 670px) {
